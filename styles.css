@@ -1,0 +1,25 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    font-style: normal;
+}
+#profile {
+    height: 200px;
+    width: 200px;
+    border-radius: 80px;
+    border-color: white;
+    border: 3px solid white;
+}
+.head {
+  display: flex;
+  margin-left: 100px;
+  
+}
+h1,h2{
+    text-align: center;
+}  
+
+#about {
+     margin-left: 150px;
+}
